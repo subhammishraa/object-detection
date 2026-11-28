@@ -130,7 +130,9 @@ The application displays a live webcam feed with detected objects surrounded by 
 ## 👨‍💻 Author
 
 **Subham Mishra**
+
 a fun project that i did in my internship just for sake of understanding of project and real world problems, hope i'll improve thi sis future phases...
 
 ## 📜 License
+
 This project is intended for educational and learning purposes.
